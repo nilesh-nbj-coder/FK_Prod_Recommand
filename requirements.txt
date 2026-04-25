@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-astradb
+langchain-openai
+datasets
+pypdf
+python-dotenv
+pandas
+flask
+prometheus_client
